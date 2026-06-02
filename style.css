@@ -1,0 +1,42 @@
+body{
+    font-family: Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+    margin-top:20px;
+    background:#fff;
+}
+
+table{
+    border-collapse:collapse;
+    width:700px;
+}
+
+th{
+    background:#8a4de8;
+    color:white;
+    padding:12px;
+    text-align:left;
+}
+
+td{
+    padding:10px;
+    border:1px solid #cfcfcf;
+}
+
+tr:nth-child(even){
+    background:#f2f2f2;
+}
+
+tr:nth-child(odd){
+    background:#dddddd;
+}
+
+.up{
+    color:#4caf50;
+    font-weight:bold;
+}
+
+.down{
+    color:#f44336;
+    font-weight:bold;
+}
